@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300" width="800" height="300"><rect width="800" height="300" fill="#0b0b0b"/>
+<defs><clipPath id="t"><rect x="4" y="262" width="792" height="30"/></clipPath></defs>
+<line x1="640" y1="140" x2="0" y2="0" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="150" y2="0" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="320" y2="0" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="500" y2="0" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="700" y2="0" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="800" y2="0" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="0" y2="120" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="0" y2="230" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="0" y2="280" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="250" y2="280" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="480" y2="280" stroke="#1b1b1b" stroke-width="1.6"/><line x1="640" y1="140" x2="800" y2="280" stroke="#1b1b1b" stroke-width="1.6"/>
+<polygon points="4,4 766,4 796,34 796,296 34,296 4,266" fill="none" stroke="#f2f2f2" stroke-width="3"/>
+<text x="40" y="52" font-family="'Courier New',Consolas,monospace" font-size="15" fill="#8a8a8a">$ whoami</text>
+<text x="40" y="112" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="48" font-weight="700" fill="#f2f2f2" textLength="400" lengthAdjust="spacingAndGlyphs">AI/ML ENGINEER</text>
+<text x="40" y="168" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="48" font-weight="700" fill="#f2f2f2" textLength="140" lengthAdjust="spacingAndGlyphs">IN THE</text>
+<text x="196" y="168" font-family="'Segoe UI',Arial,Helvetica,sans-serif" font-size="48" font-weight="700" fill="#e5383b" textLength="200" lengthAdjust="spacingAndGlyphs">MAKING</text>
+<rect x="408" y="132" width="16" height="36" fill="#e5383b"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></rect>
+<text x="40" y="206" font-family="'Courier New',Consolas,monospace" font-size="15" fill="#b5b5b5">Building across LLMs, forecasting and robotics.</text>
+<circle cx="46" cy="232" r="4" fill="#e5383b"><animate attributeName="opacity" values="1;.2;1" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="60" y="237" font-family="'Courier New',Consolas,monospace" font-size="13" fill="#8a8a8a">open to internships  |  Mumbai  Pune  Ahmedabad  remote</text>
+<g stroke="#f2f2f2" stroke-width="2.5" fill="#0b0b0b"><circle cx="660" cy="112" r="34"/><path d="M590 262 C590 190 620 150 660 146 C700 150 730 190 730 262 Z"/></g>
+<path d="M622 148 C634 126 686 126 698 148 L684 162 C674 148 646 148 636 162 Z" fill="#e5383b"/>
+<path d="M684 160 L704 226 L686 232 L670 168 Z" fill="#e5383b"><animateTransform attributeName="transform" type="rotate" values="0 684 160;6 684 160;0 684 160" dur="2.4s" repeatCount="indefinite"/></path>
+<path d="M642 106 L660 114 L678 106" stroke="#f2f2f2" stroke-width="2.5" fill="none"/>
+<rect x="4" y="262" width="792" height="30" fill="#e5383b"/>
+<g clip-path="url(#t)"><text y="283" font-family="'Courier New',Consolas,monospace" font-size="14" font-weight="700" fill="#0b0b0b" xml:space="preserve">LLMS // FORECASTING // ROBOTICS // VLMS // NLP // AGENTS // SHIP IT // LLMS // FORECASTING // ROBOTICS // VLMS // NLP // AGENTS // SHIP IT // LLMS // FORECASTING // ROBOTICS // VLMS // NLP // AGENTS // SHIP IT // LLMS // FORECASTING // ROBOTICS // VLMS // NLP // AGENTS // SHIP IT // <animateTransform attributeName="transform" type="translate" from="0 0" to="-1193 0" dur="24s" repeatCount="indefinite"/></text></g>
+</svg>
